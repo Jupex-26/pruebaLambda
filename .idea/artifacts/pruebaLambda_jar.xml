@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="pruebaLambda:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/pruebaLambda_jar</output-path>
+    <root id="archive" name="pruebaLambda.jar">
+      <element id="module-output" name="pruebaLambda" />
+    </root>
+  </artifact>
+</component>
